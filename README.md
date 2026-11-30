@@ -49,9 +49,17 @@ My profile picture is Snarf from Thundercats, if you're wondering.
     </td>
   </tr>
   <tr>
+    <td valign="top"><b>Mobile & Desktop</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Capacitor-05122A?style=flat&logo=capacitor" />&nbsp;
+      <img src="https://img.shields.io/badge/-Electron-05122A?style=flat&logo=electron" />
+    </td>
+  </tr>
+  <tr>
     <td valign="top"><b>Backend</b></td>
     <td>
       <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi" />&nbsp;
+      <img src="https://img.shields.io/badge/-Fastify-05122A?style=flat&logo=fastify" />&nbsp;
       <img src="https://img.shields.io/badge/-SQLAlchemy-05122A?style=flat&logo=sqlalchemy" />
     </td>
   </tr>
@@ -72,6 +80,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
     <td>
       <img src="https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql" />&nbsp;
       <img src="https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql" />&nbsp;
+      <img src="https://img.shields.io/badge/-SQLite-05122A?style=flat&logo=sqlite" />&nbsp;
       <img src="https://img.shields.io/badge/-Supabase-05122A?style=flat&logo=supabase" />&nbsp;
       <img src="https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis" />&nbsp;
       <img src="https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas" />&nbsp;
@@ -108,13 +117,14 @@ My profile picture is Snarf from Thundercats, if you're wondering.
 
 | Project | Description |
 |---|---|
-| [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows: mouse, keyboard and media controls over the local network, with a browser-based server dashboard. |
-| [WindFull](https://github.com/leobrqz/Windfull) | Open-source local alternative to Samsung SmartThings for controlling Samsung WindFree air conditioners from Android and Windows. |
+| [OurHome](https://github.com/leobrqz/OurHome) | Local-first household app for tracking supplies, shopping, tasks, bills and shared expenses. |
+| [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows with mouse, keyboard and media controls, plus a browser-based server dashboard. |
+| [WindFull](https://github.com/leobrqz/Windfull) | Open-source Android client for controlling Samsung WindFree air conditioners through a Windows host on the local network. |
 | [Lyrics, Please](https://github.com/leobrqz/LyricsExtension) | Open-source Firefox extension to find song lyrics, read Portuguese translations and save favorites. |
 | [Sopesa](https://sopesa-web.vercel.app/) | AI-powered software development estimation. |
 | [JobAppliesTracker](https://github.com/leobrqz/JobAppliesTracker) | Track applications across platforms, manage companies, schedule interviews and keep your pipeline organized. |
 | [ShScriptHub](https://github.com/leobrqz/ShScriptHub) | Run shell scripts from one place, scan project folders, detect environments, schedule runs and follow logs. |
-| [TrackLyrics-ytdlp](https://github.com/leobrqz/TrackLyrics-ytdlp) | Download tracks from YouTube, fetch lyrics and organize them in a local PySide6 application. |
+| [TrackLyrics-ytdlp](https://github.com/leobrqz/TrackLyrics-ytdlp) | Download audio from YouTube, fetch lyrics and manage a local music library in a Tauri desktop app. |
 | [AutoPot-DR](https://github.com/leobrqz/AutoPot-DR) | Auto-potion tool for Dwarven Realms built with a PyQt5 overlay and memory reading with Pymem. |
 
 ---
