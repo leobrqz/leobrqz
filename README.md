@@ -5,7 +5,7 @@
 </p>
 
 
-I'm a Full Stack and AI Developer from Brazil who builds end-to-end applications, from product ideas to frontend and backend development, integrations, deployment and infrastructure.
+I'm a Full Stack and AI Developer from Brazil focused on backend development and end-to-end product delivery, from implementation and integrations to deployment and infrastructure.
 
 My main stack is TypeScript, React, Next.js, Python, FastAPI and PostgreSQL. I also work with LangChain and OpenAI APIs for AI integrations, and Docker for deployment.
 
@@ -33,6 +33,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript" />&nbsp;
       <img src="https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript" />&nbsp;
       <img src="https://img.shields.io/badge/-Java-05122A?style=flat&logo=openjdk" />&nbsp;
+      <img src="https://img.shields.io/badge/-Dart-05122A?style=flat&logo=dart" />&nbsp;
       <img src="https://img.shields.io/badge/-SQL-05122A?style=flat&logo=postgresql" />&nbsp;
       <img src="https://img.shields.io/badge/-HTML-05122A?style=flat&logo=html5" />&nbsp;
       <img src="https://img.shields.io/badge/-CSS-05122A?style=flat&logo=css3&logoColor=1572B6" />&nbsp;
@@ -51,6 +52,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
   <tr>
     <td valign="top"><b>Mobile & Desktop</b></td>
     <td>
+      <img src="https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter" />&nbsp;
       <img src="https://img.shields.io/badge/-Capacitor-05122A?style=flat&logo=capacitor" />&nbsp;
       <img src="https://img.shields.io/badge/-Electron-05122A?style=flat&logo=electron" />
     </td>
@@ -58,6 +60,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
   <tr>
     <td valign="top"><b>Backend</b></td>
     <td>
+      <img src="https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=nodedotjs" />&nbsp;
       <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi" />&nbsp;
       <img src="https://img.shields.io/badge/-Fastify-05122A?style=flat&logo=fastify" />&nbsp;
       <img src="https://img.shields.io/badge/-SQLAlchemy-05122A?style=flat&logo=sqlalchemy" />
@@ -71,8 +74,25 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-RAG-05122A?style=flat" />&nbsp;
       <img src="https://img.shields.io/badge/-Pinecone-05122A?style=flat&logo=pinecone" />&nbsp;
       <img src="https://img.shields.io/badge/-Hugging%20Face-05122A?style=flat&logo=huggingface" />&nbsp;
-      <img src="https://img.shields.io/badge/-Playwright-05122A?style=flat&logo=playwright" />&nbsp;
       <img src="https://img.shields.io/badge/-BeautifulSoup-05122A?style=flat" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Quality & Methods</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Automated%20Testing-05122A?style=flat" />&nbsp;
+      <img src="https://img.shields.io/badge/-Unit%20Testing-05122A?style=flat" />&nbsp;
+      <img src="https://img.shields.io/badge/-Integration%20Testing-05122A?style=flat" />&nbsp;
+      <img src="https://img.shields.io/badge/-TDD-05122A?style=flat" />&nbsp;
+      <img src="https://img.shields.io/badge/-Playwright-05122A?style=flat&logo=playwright" />&nbsp;
+      <img src="https://img.shields.io/badge/-Agile%20Methodologies-05122A?style=flat" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Integrations & Payments</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/-Stripe-05122A?style=flat&logo=stripe" />&nbsp;
+      <img src="https://img.shields.io/badge/-Asaas-05122A?style=flat" />
     </td>
   </tr>
   <tr>
@@ -96,7 +116,9 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker" />&nbsp;
       <img src="https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux" />&nbsp;
       <img src="https://img.shields.io/badge/-Cloudflare-05122A?style=flat&logo=cloudflare" />&nbsp;
-      <img src="https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel" />
+      <img src="https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel" />&nbsp;
+      <img src="https://img.shields.io/badge/-Jenkins-05122A?style=flat&logo=jenkins" />&nbsp;
+      <img src="https://img.shields.io/badge/-CI%2FCD-05122A?style=flat" />
     </td>
   </tr>
   <tr>
@@ -106,6 +128,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github" />&nbsp;
       <img src="https://img.shields.io/badge/-Codex-05122A?style=flat&logo=openai" />&nbsp;
       <img src="https://img.shields.io/badge/-Claude%20Code-05122A?style=flat&logo=claude" />&nbsp;
+      <img src="https://img.shields.io/badge/-OpenCode-05122A?style=flat" />&nbsp;
       <img src="https://img.shields.io/badge/-Cursor-05122A?style=flat&logo=cursor" />
     </td>
   </tr>
@@ -118,8 +141,8 @@ My profile picture is Snarf from Thundercats, if you're wondering.
 | Project | Description |
 |---|---|
 | [OurHome](https://github.com/leobrqz/OurHome) | Local-first household app for tracking supplies, shopping, tasks, bills and shared expenses. |
-| [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows with mouse, keyboard and media controls, plus a browser-based server dashboard. |
-| [WindFull](https://github.com/leobrqz/Windfull) | Open-source Android client for controlling Samsung WindFree air conditioners through a Windows host on the local network. |
+| [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows built with Flutter, with a shared Dart core for mouse, keyboard and media controls, plus a browser-based server dashboard. |
+| [WindFull](https://github.com/leobrqz/Windfull) | Open-source Android client and Windows host built with Flutter and Dart for controlling Samsung WindFree air conditioners on a local network. |
 | [Lyrics, Please](https://github.com/leobrqz/LyricsExtension) | Open-source Firefox extension to find song lyrics, read Portuguese translations and save favorites. |
 | [Sopesa](https://sopesa-web.vercel.app/) | AI-powered software development estimation. |
 | [JobAppliesTracker](https://github.com/leobrqz/JobAppliesTracker) | Track applications across platforms, manage companies, schedule interviews and keep your pipeline organized. |
