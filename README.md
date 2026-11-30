@@ -142,7 +142,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
 |---|---|
 | [OurHome](https://github.com/leobrqz/OurHome) | Local-first household app for tracking supplies, shopping, tasks, bills and shared expenses. |
 | [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows built with Flutter, with a shared Dart core for mouse, keyboard and media controls, plus a browser-based server dashboard. |
-| [WindFull](https://github.com/leobrqz/Windfull) | Open-source Android client and Windows host built with Flutter and Dart for controlling Samsung WindFree air conditioners on a local network. |
+| [WindFull](https://github.com/leobrqz/Windfull) | Open-source Flutter/Dart Android app for controlling Samsung WindFree air conditioners through a Windows host on the local network. |
 | [Lyrics, Please](https://github.com/leobrqz/LyricsExtension) | Open-source Firefox extension to find song lyrics, read Portuguese translations and save favorites. |
 | [Sopesa](https://sopesa-web.vercel.app/) | AI-powered software development estimation. |
 | [JobAppliesTracker](https://github.com/leobrqz/JobAppliesTracker) | Track applications across platforms, manage companies, schedule interviews and keep your pipeline organized. |
