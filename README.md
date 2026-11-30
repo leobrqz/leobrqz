@@ -46,12 +46,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-React-05122A?style=flat&logo=react" />&nbsp;
       <img src="https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=nextdotjs" />&nbsp;
       <img src="https://img.shields.io/badge/-Vite-05122A?style=flat&logo=vite" />&nbsp;
-      <img src="https://img.shields.io/badge/-Tailwind%20CSS-05122A?style=flat&logo=tailwindcss" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>Mobile & Desktop</b></td>
-    <td>
+      <img src="https://img.shields.io/badge/-Tailwind%20CSS-05122A?style=flat&logo=tailwindcss" />&nbsp;
       <img src="https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter" />&nbsp;
       <img src="https://img.shields.io/badge/-Capacitor-05122A?style=flat&logo=capacitor" />&nbsp;
       <img src="https://img.shields.io/badge/-Electron-05122A?style=flat&logo=electron" />
@@ -64,8 +59,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi" />&nbsp;
       <img src="https://img.shields.io/badge/-Fastify-05122A?style=flat&logo=fastify" />&nbsp;
       <img src="https://img.shields.io/badge/-SQLAlchemy-05122A?style=flat&logo=sqlalchemy" />&nbsp;
-      <img src="https://img.shields.io/badge/-Prisma-05122A?style=flat&logo=prisma" />&nbsp;
-      <img src="https://img.shields.io/badge/-REST%20%26%20GraphQL%20APIs-05122A?style=flat" />
+      <img src="https://img.shields.io/badge/-Prisma-05122A?style=flat&logo=prisma" />
     </td>
   </tr>
   <tr>
@@ -74,24 +68,11 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain" />&nbsp;
       <img src="https://img.shields.io/badge/-OpenAI%20API-05122A?style=flat&logo=openai" />&nbsp;
       <img src="https://img.shields.io/badge/-OpenAI%20Agents%20SDK-05122A?style=flat&logo=openai" /><br />
-      <img src="https://img.shields.io/badge/-MCP%20%28Model%20Context%20Protocol%29-05122A?style=flat" />&nbsp;
-      <img src="https://img.shields.io/badge/-RAG-05122A?style=flat" />&nbsp;
       <img src="https://img.shields.io/badge/-n8n-05122A?style=flat&logo=n8n" />&nbsp;
       <img src="https://img.shields.io/badge/-Pinecone-05122A?style=flat&logo=pinecone" />&nbsp;
       <br />
       <img src="https://img.shields.io/badge/-Hugging%20Face-05122A?style=flat&logo=huggingface" />&nbsp;
       <img src="https://img.shields.io/badge/-BeautifulSoup-05122A?style=flat" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>Quality & Methods</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/-Automated%20Testing-05122A?style=flat" />&nbsp;
-      <img src="https://img.shields.io/badge/-Unit%20Testing-05122A?style=flat" />&nbsp;
-      <img src="https://img.shields.io/badge/-Integration%20Testing-05122A?style=flat" />&nbsp;
-      <img src="https://img.shields.io/badge/-TDD-05122A?style=flat" />&nbsp;
-      <img src="https://img.shields.io/badge/-Playwright-05122A?style=flat&logo=playwright" />&nbsp;
-      <img src="https://img.shields.io/badge/-Agile%20Methodologies-05122A?style=flat" />
     </td>
   </tr>
   <tr>
@@ -139,7 +120,8 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-Codex-05122A?style=flat&logo=openai" />&nbsp;
       <img src="https://img.shields.io/badge/-Claude%20Code-05122A?style=flat&logo=claude" />&nbsp;
       <img src="https://img.shields.io/badge/-OpenCode-05122A?style=flat" />&nbsp;
-      <img src="https://img.shields.io/badge/-Cursor-05122A?style=flat&logo=cursor" />
+      <img src="https://img.shields.io/badge/-Cursor-05122A?style=flat&logo=cursor" />&nbsp;
+      <img src="https://img.shields.io/badge/-Playwright-05122A?style=flat&logo=playwright" />
     </td>
   </tr>
 </table>
