@@ -63,7 +63,9 @@ My profile picture is Snarf from Thundercats, if you're wondering.
       <img src="https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=nodedotjs" />&nbsp;
       <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi" />&nbsp;
       <img src="https://img.shields.io/badge/-Fastify-05122A?style=flat&logo=fastify" />&nbsp;
-      <img src="https://img.shields.io/badge/-SQLAlchemy-05122A?style=flat&logo=sqlalchemy" />
+      <img src="https://img.shields.io/badge/-SQLAlchemy-05122A?style=flat&logo=sqlalchemy" />&nbsp;
+      <img src="https://img.shields.io/badge/-Prisma-05122A?style=flat&logo=prisma" />&nbsp;
+      <img src="https://img.shields.io/badge/-REST%20%26%20GraphQL%20APIs-05122A?style=flat" />
     </td>
   </tr>
   <tr>
@@ -71,8 +73,12 @@ My profile picture is Snarf from Thundercats, if you're wondering.
     <td>
       <img src="https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain" />&nbsp;
       <img src="https://img.shields.io/badge/-OpenAI%20API-05122A?style=flat&logo=openai" />&nbsp;
+      <img src="https://img.shields.io/badge/-OpenAI%20Agents%20SDK-05122A?style=flat&logo=openai" /><br />
+      <img src="https://img.shields.io/badge/-MCP%20%28Model%20Context%20Protocol%29-05122A?style=flat" />&nbsp;
       <img src="https://img.shields.io/badge/-RAG-05122A?style=flat" />&nbsp;
+      <img src="https://img.shields.io/badge/-n8n-05122A?style=flat&logo=n8n" />&nbsp;
       <img src="https://img.shields.io/badge/-Pinecone-05122A?style=flat&logo=pinecone" />&nbsp;
+      <br />
       <img src="https://img.shields.io/badge/-Hugging%20Face-05122A?style=flat&logo=huggingface" />&nbsp;
       <img src="https://img.shields.io/badge/-BeautifulSoup-05122A?style=flat" />
     </td>
@@ -99,10 +105,11 @@ My profile picture is Snarf from Thundercats, if you're wondering.
     <td valign="top"><b>Data & Databases</b></td>
     <td>
       <img src="https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql" />&nbsp;
+      <img src="https://img.shields.io/badge/-pgvector-05122A?style=flat" />&nbsp;
       <img src="https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql" />&nbsp;
       <img src="https://img.shields.io/badge/-SQLite-05122A?style=flat&logo=sqlite" />&nbsp;
       <img src="https://img.shields.io/badge/-Supabase-05122A?style=flat&logo=supabase" />&nbsp;
-      <img src="https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis" />&nbsp;
+      <img src="https://img.shields.io/badge/-Redis-05122A?style=flat&logo=redis" /><br />
       <img src="https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas" />&nbsp;
       <img src="https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy" />&nbsp;
       <img src="https://img.shields.io/badge/-Scikit--Learn-05122A?style=flat&logo=scikitlearn" />&nbsp;
@@ -113,12 +120,15 @@ My profile picture is Snarf from Thundercats, if you're wondering.
     <td valign="top"><b>Cloud & DevOps</b></td>
     <td>
       <img src="https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazonaws" />&nbsp;
+      <img src="https://img.shields.io/badge/-AWS%20EC2-05122A?style=flat&logo=amazonec2" />&nbsp;
       <img src="https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker" />&nbsp;
       <img src="https://img.shields.io/badge/-Linux-05122A?style=flat&logo=linux" />&nbsp;
       <img src="https://img.shields.io/badge/-Cloudflare-05122A?style=flat&logo=cloudflare" />&nbsp;
+      <br />
       <img src="https://img.shields.io/badge/-Vercel-05122A?style=flat&logo=vercel" />&nbsp;
       <img src="https://img.shields.io/badge/-Jenkins-05122A?style=flat&logo=jenkins" />&nbsp;
-      <img src="https://img.shields.io/badge/-CI%2FCD-05122A?style=flat" />
+      <img src="https://img.shields.io/badge/-CI%2FCD-05122A?style=flat" />&nbsp;
+      <img src="https://img.shields.io/badge/-Self--Hosted%20Infrastructure-05122A?style=flat" />
     </td>
   </tr>
   <tr>
