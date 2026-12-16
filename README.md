@@ -130,19 +130,19 @@ My profile picture is Snarf from Thundercats, if you're wondering.
 
 ### Projects
 
-| Project | Description |
-|---|---|
-| [Homie](https://github.com/leobrqz/Homie) | Local-first household app for tracking supplies, shopping, tasks, bills and shared expenses. |
-| [Argos](https://github.com/leobrqz/argos) | Local Windows dashboard for comparing changes in Instagram follower and following lists, visualizing connections and storing the history locally. |
-| <a href="https://github.com/leobrqz/Mallard/releases/latest"><img src="https://raw.githubusercontent.com/leobrqz/Mallard/main/mallard/frontend/public/favicon.svg" width="24" alt="Mallard logo" /></a> [Mallard](https://github.com/leobrqz/Mallard) | Self-hosted Minecraft server panel for one operator and a small group of friends. [Latest release](https://github.com/leobrqz/Mallard/releases/latest). |
-| [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows built with Flutter, with a shared Dart core for mouse, keyboard and media controls, plus a browser-based server dashboard. |
-| [WindFull](https://github.com/leobrqz/Windfull) | Open-source Flutter/Dart Android app for controlling Samsung WindFree air conditioners through a Windows host on the local network. |
-| [Lyrics, Please](https://github.com/leobrqz/LyricsExtension) | Open-source Firefox extension to find song lyrics, read Portuguese translations and save favorites. |
-| [Sopesa](https://sopesa-web.vercel.app/) | AI-powered software development estimation. |
-| [JobAppliesTracker](https://github.com/leobrqz/JobAppliesTracker) | Track applications across platforms, manage companies, schedule interviews and keep your pipeline organized. |
-| [ShScriptHub](https://github.com/leobrqz/ShScriptHub) | Run shell scripts from one place, scan project folders, detect environments, schedule runs and follow logs. |
-| [TrackLyrics-ytdlp](https://github.com/leobrqz/TrackLyrics-ytdlp) | Download audio from YouTube, fetch lyrics and manage a local music library in a Tauri desktop app. |
-| [AutoPot-DR](https://github.com/leobrqz/AutoPot-DR) | Auto-potion tool for Dwarven Realms built with a PyQt5 overlay and memory reading with Pymem. |
+| Logo | Project | Description |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/homie-ic_launcher.png" width="28" alt="Homie logo" /> | [Homie](https://github.com/leobrqz/Homie) | Local-first household app for tracking supplies, shopping, tasks, bills and shared expenses. |
+| <img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/argos-mark.svg" width="28" alt="Argos logo" /> | [Argos](https://github.com/leobrqz/argos) | Local Windows dashboard for comparing changes in Instagram follower and following lists, visualizing connections and storing the history locally. |
+| <a href="https://github.com/leobrqz/Mallard/releases/latest"><img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/mallard.svg" width="28" alt="Mallard logo" /></a> | [Mallard](https://github.com/leobrqz/Mallard) | Self-hosted Minecraft server panel for one operator and a small group of friends. [Latest release](https://github.com/leobrqz/Mallard/releases/latest). |
+| <img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/open-remote-control.svg" width="28" alt="Open Remote Control logo" /> | [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows built with Flutter, with a shared Dart core for mouse, keyboard and media controls, plus a browser-based server dashboard. |
+| <img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/windfull.svg" width="28" alt="WindFull logo" /> | [WindFull](https://github.com/leobrqz/Windfull) | Open-source Flutter/Dart Android app for controlling Samsung WindFree air conditioners through a Windows host on the local network. |
+| <img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/lyrics-please.svg" width="28" alt="Lyrics, Please logo" /> | [Lyrics, Please](https://github.com/leobrqz/LyricsExtension) | Open-source Firefox extension to find song lyrics, read Portuguese translations and save favorites. |
+| <img src="https://sopesa-web.vercel.app/favicon.svg" width="28" alt="Sopesa logo" /> | [Sopesa](https://sopesa-web.vercel.app/) | AI-powered software development estimation. |
+| <img src="https://raw.githubusercontent.com/leobrqz/leobrqz.github.io/07178b45823813d18ecc40c00a5053ea2614fefe/public/imgs/projects/job-applies-tracker.svg" width="28" alt="JobAppliesTracker logo" /> | [JobAppliesTracker](https://github.com/leobrqz/JobAppliesTracker) | Track applications across platforms, manage companies, schedule interviews and keep your pipeline organized. |
+| <img src="https://raw.githubusercontent.com/leobrqz/ShScriptHub/99615e574a007bfcbff345920071e5e9aebd8daa/assets/icon.ico" width="28" alt="ShScriptHub app icon" /> | [ShScriptHub](https://github.com/leobrqz/ShScriptHub) | Run shell scripts from one place, scan project folders, detect environments, schedule runs and follow logs. |
+| <img src="https://raw.githubusercontent.com/leobrqz/TrackLyrics-ytdlp/806598185b2cb9f9d0956439bb53fb16aeae8a7f/assets/icon.ico" width="28" alt="TrackLyrics-ytdlp app icon" /> | [TrackLyrics-ytdlp](https://github.com/leobrqz/TrackLyrics-ytdlp) | Download audio from YouTube, fetch lyrics and manage a local music library in a Tauri desktop app. |
+| <img src="https://raw.githubusercontent.com/leobrqz/AutoPot-DR/2a254ca3a6494cedd4727e0f8dfd817f75da569e/imgs/icon.png" width="28" alt="AutoPot-DR app icon" /> | [AutoPot-DR](https://github.com/leobrqz/AutoPot-DR) | Auto-potion tool for Dwarven Realms built with a PyQt5 overlay and memory reading with Pymem. |
 
 ---
 
