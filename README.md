@@ -134,6 +134,7 @@ My profile picture is Snarf from Thundercats, if you're wondering.
 |---|---|
 | [Homie](https://github.com/leobrqz/Homie) | Local-first household app for tracking supplies, shopping, tasks, bills and shared expenses. |
 | [Argos](https://github.com/leobrqz/argos) | Local Windows dashboard for comparing changes in Instagram follower and following lists, visualizing connections and storing the history locally. |
+| <a href="https://github.com/leobrqz/Mallard/releases/latest"><img src="https://raw.githubusercontent.com/leobrqz/Mallard/main/mallard/frontend/public/favicon.svg" width="24" alt="Mallard logo" /></a> [Mallard](https://github.com/leobrqz/Mallard) | Self-hosted Minecraft server panel for one operator and a small group of friends. [Latest release](https://github.com/leobrqz/Mallard/releases/latest). |
 | [Open Remote Control](https://github.com/leobrqz/OpenRemoteControl) | Open-source Android remote for Windows built with Flutter, with a shared Dart core for mouse, keyboard and media controls, plus a browser-based server dashboard. |
 | [WindFull](https://github.com/leobrqz/Windfull) | Open-source Flutter/Dart Android app for controlling Samsung WindFree air conditioners through a Windows host on the local network. |
 | [Lyrics, Please](https://github.com/leobrqz/LyricsExtension) | Open-source Firefox extension to find song lyrics, read Portuguese translations and save favorites. |
