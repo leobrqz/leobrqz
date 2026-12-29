@@ -16,7 +16,7 @@ If you're a recruiter, my favorite animal is the orangutan because it is curious
 ### Get in touch
 
 <a href="https://www.linkedin.com/in/leonardobri/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>&nbsp;
-<a href="https://leonardobriquezi.me"><img src="https://img.shields.io/badge/-leonardobriquezi.me-4285F4?style=flat&logo=google-chrome&logoColor=white" /></a>&nbsp;
+<a href="https://leobrqz.com"><img src="https://img.shields.io/badge/-leobrqz.com-4285F4?style=flat&logo=google-chrome&logoColor=white" /></a>&nbsp;
 <a href="mailto:leonardobriquezi01@gmail.com"><img src="https://img.shields.io/badge/Mail-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 
 My profile picture is Snarf from Thundercats, if you're wondering.
